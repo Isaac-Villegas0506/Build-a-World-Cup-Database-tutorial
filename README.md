@@ -4,6 +4,28 @@
 
 ---
 
+## ⚠️ IMPORTANT - READ FIRST
+
+### 📋 **All Commands Are Copy-Paste Ready!**
+Every command in this tutorial is designed to be **copied and pasted directly** into your terminal. No modifications needed!
+
+### 🔄 **Having Issues? Start Fresh!**
+If you're experiencing problems with an existing project:
+
+1. **Delete your old database:**
+   ```bash
+   psql --username=freecodecamp --dbname=postgres -c "DROP DATABASE IF EXISTS worldcup;"
+   ```
+
+2. **Delete old project files:**
+   ```bash
+   rm -rf games.csv insert_data.sh queries.sh worldcup.sql
+   ```
+
+3. **Follow this tutorial from the beginning** - All commands are ready to copy and paste!
+
+---
+
 ## English Version
 
 ### Project Overview

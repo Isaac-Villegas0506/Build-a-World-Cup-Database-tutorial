@@ -4,6 +4,28 @@
 
 ---
 
+## ⚠️ IMPORTANTE - LEE ESTO PRIMERO
+
+### 📋 **¡Todos los Comandos Están Listos para Copiar y Pegar!**
+Cada comando en este tutorial está diseñado para ser **copiado y pegado directamente** en tu terminal. ¡No necesitas modificar nada!
+
+### 🔄 **¿Tienes Problemas? ¡Empieza de Cero!**
+Si estás experimentando problemas con un proyecto existente:
+
+1. **Elimina tu base de datos anterior:**
+   ```bash
+   psql --username=freecodecamp --dbname=postgres -c "DROP DATABASE IF EXISTS worldcup;"
+   ```
+
+2. **Elimina los archivos del proyecto anterior:**
+   ```bash
+   rm -rf games.csv insert_data.sh queries.sh worldcup.sql
+   ```
+
+3. **Sigue este tutorial desde el principio** - ¡Todos los comandos están listos para copiar y pegar!
+
+---
+
 ## Versión en Español
 
 ### Descripción del Proyecto
